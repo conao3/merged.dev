@@ -75,6 +75,10 @@ pnpm dev
 
 The frontend starts at `http://localhost:3001` (or the next available port).
 
+<img src="images/events.png" alt="merged.dev event list page with a search box and event cards" width="837">
+
+The event list page, showing the sample data in `frontend/lib/mock-data.ts`.
+
 ## Development
 
 ### Backend Commands
