@@ -1,5 +1,5 @@
-<p align="center"><img src="docs/assets/banner.png" alt="merged.dev: Browse and search tech events with Next.js and Rust" width="880"></p>
-<p align="center"><strong>Browse and search tech events with Next.js and Rust</strong></p>
+<p align="center"><img src="docs/assets/banner.png" alt="merged.dev: Early prototype of a tech events site with a Next.js frontend and a Rust API" width="880"></p>
+<p align="center"><strong>Early prototype of a tech events site with a Next.js frontend and a Rust API</strong></p>
 <p align="center"><a href="https://github.com/conao3/merged.dev/stargazers"><img src="https://img.shields.io/github/stars/conao3/merged.dev?style=flat" alt="GitHub stars"></a></p>
 <p align="center"><a href="#getting-started">Getting Started</a> | <a href="#development">Development</a> | <a href="#project-structure">Project Structure</a></p>
 <h1>merged.dev</h1>
