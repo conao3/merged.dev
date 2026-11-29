@@ -1,19 +1,19 @@
 # Frontend - Next.js Application
 
-This is a [Next.js](https://nextjs.org/) project bootstrapped with Next.js 14+ using the App Router architecture.
+This is a [Next.js](https://nextjs.org/) project built with Next.js 16 using the App Router architecture.
 
 ## Tech Stack
 
-- **Framework**: Next.js 14+ (App Router)
+- **Framework**: Next.js 16 (App Router)
 - **Language**: TypeScript
-- **Runtime**: Node.js 20+
+- **Runtime**: Node.js 26+
 - **Package Manager**: pnpm
 
 ## Getting Started
 
 ### Prerequisites
 
-- Node.js 18.17 or higher
+- Node.js 26 or higher
 - pnpm (or npm/yarn)
 
 ### Installation
@@ -36,7 +36,7 @@ pnpm dev
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3001](http://localhost:3001) with your browser to see the result.
 
 The application uses Next.js App Router with:
 
@@ -109,7 +109,7 @@ To learn more about Next.js, take a look at the following resources:
 
 ## Port Information
 
-- **Development**: http://localhost:3000
-- **Production**: http://localhost:3000 (configurable via PORT environment variable)
+- **Development**: http://localhost:3001
+- **Production**: http://localhost:3001
 
-If port 3000 is in use, Next.js will automatically try ports 3001, 3002, etc.
+Both scripts in `package.json` set the port with `-p 3001`.
