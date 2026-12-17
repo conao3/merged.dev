@@ -81,11 +81,13 @@ frontend/
 │   ├── layout.tsx     # Root layout (required)
 │   ├── page.tsx       # Homepage
 │   └── globals.css    # Global styles
+├── lib/               # Shared frontend code and mock data
 ├── public/            # Static assets
-├── .eslintrc.json     # ESLint configuration
 ├── .gitignore         # Git ignore rules
+├── eslint.config.mjs  # ESLint flat configuration
 ├── next.config.js     # Next.js configuration
 ├── package.json       # Dependencies and scripts
+├── pnpm-workspace.yaml # pnpm build and dependency settings
 ├── tsconfig.json      # TypeScript configuration
 └── README.md          # This file
 ```
