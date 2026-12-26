@@ -4,9 +4,7 @@
 //! database isolation for each test. Each test receives its own database
 //! connection pool with a clean schema applied via fixtures.
 
-#![allow(unused_imports)]
-
-use backend::models::user::{User, create_user, get_user_by_id};
+use backend::models::user::{create_user, get_user_by_id};
 use sqlx::PgPool;
 use uuid::Uuid;
 
