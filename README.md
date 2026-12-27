@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/assets/banner.png" alt="merged.dev: Early prototype of a tech events site with a Next.js frontend and a Rust API" width="880"></p>
 <p align="center"><strong>Early prototype of a tech events site with a Next.js frontend and a Rust API</strong></p>
 <p align="center"><a href="https://github.com/conao3/merged.dev/stargazers"><img src="https://img.shields.io/github/stars/conao3/merged.dev?style=flat" alt="GitHub stars"></a></p>
-<p align="center"><a href="#quick-start">Quick Start</a> | <a href="#development">Development</a> | <a href="#project-structure">Project Structure</a> | <a href="#license">License</a></p>
+<p align="center"><a href="#quick-start">Quick Start</a> | <a href="#development">Development</a> | <a href="#project-structure">Project Structure</a></p>
 <h1>merged.dev</h1>
 
 `merged.dev` is an early prototype of a tech events site combining a Next.js 16 (App Router), React 19, and TypeScript 6 frontend with a Rust Axum and SQLx API backed by PostgreSQL 17. Database schema migrations are managed declaratively with `sqldef` (`backend/schema.sql`). The frontend event list page currently renders sample entries from `frontend/lib/mock-data.ts`.
@@ -66,4 +66,4 @@ pnpm lint
 - `backend/schema.sql`: Declarative PostgreSQL schema applied with `psqldef`
 - `frontend/`: Next.js 16 + React 19 + TypeScript 6 web application
 - `frontend/lib/mock-data.ts`: Sample event data displayed on the event list page
-- `docker-compose.yml`: Local PostgreSQL 17 service definition
+- `compose.yaml`: Local PostgreSQL 17 service definition
