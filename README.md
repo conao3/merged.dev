@@ -67,3 +67,7 @@ pnpm lint
 - `frontend/`: Next.js 16 + React 19 + TypeScript 6 web application
 - `frontend/lib/mock-data.ts`: Sample event data displayed on the event list page
 - `compose.yaml`: Local PostgreSQL 17 service definition
+
+## License
+
+Licensed under the [Apache-2.0](LICENSE) License.
